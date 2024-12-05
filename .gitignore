@@ -3,3 +3,7 @@ session
 
 # Problem input
 input
+
+# Rust target directory
+target/
+.bacon-locations
