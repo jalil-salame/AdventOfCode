@@ -33,27 +33,27 @@ mod test {
 
     #[test]
     fn problem_1_example() -> miette::Result<()> {
-        assert_eq!(problem_1(EXAMPLE_INPUT)?, 0);
+        assert_eq!(problem_1(EXAMPLE_INPUT), 0);
         Ok(())
     }
 
     #[test]
     fn problem_1_actual() -> miette::Result<()> {
-        assert_eq!(problem_1(&read_input()?)?, 0);
+        assert_eq!(problem_1(&read_input()?), 0);
         Ok(())
     }
 
     #[test]
     #[ignore = "not yet implemented"]
     fn problem_2_example() -> miette::Result<()> {
-        assert_eq!(problem_2(EXAMPLE_INPUT)?, 0);
+        assert_eq!(problem_2(EXAMPLE_INPUT), 0);
         Ok(())
     }
 
     #[test]
     #[ignore = "not yet implemented"]
     fn problem_2_actual() -> miette::Result<()> {
-        assert_eq!(problem_2(&read_input()?)?, 0);
+        assert_eq!(problem_2(&read_input()?), 0);
         Ok(())
     }
 }
